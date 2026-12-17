@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stelle-studio.com.tw/sitemap.xml
